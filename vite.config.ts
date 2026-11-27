@@ -7,6 +7,8 @@ import { defineConfig } from "vite"
 const rootDir = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
+  // GitHub Pages project site: https://raihan-ios.github.io/Pizza-hunt/
+  base: "/Pizza-hunt/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

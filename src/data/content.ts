@@ -1,3 +1,5 @@
+import { asset } from "@/lib/asset"
+
 export const brand = {
   name: "Pizza Hunt",
   tagline: "FRESH. FIERY. IRRESISTIBLE.",
@@ -60,28 +62,28 @@ export const menuItems = [
     name: "Hunt Pepperoni",
     description: "Crisp edges, molten cheese, and pepperoni that curls into flavor cups.",
     basePrice: 549,
-    image: "/menu/menu-pepperoni.jpg",
+    image: asset("/menu/menu-pepperoni.jpg"),
   },
   {
     id: "garden-fire",
     name: "Garden Fire",
     description: "Basil, mushrooms, peppers, and olives on a blistered golden crust.",
     basePrice: 499,
-    image: "/menu/menu-garden.jpg",
+    image: asset("/menu/menu-garden.jpg"),
   },
   {
     id: "bbq-smoke-trail",
     name: "BBQ Smoke Trail",
     description: "Charred chicken, sticky BBQ glaze, and a pull of golden mozzarella.",
     basePrice: 599,
-    image: "/menu/menu-bbq.jpg",
+    image: asset("/menu/menu-bbq.jpg"),
   },
   {
     id: "classic-margherita",
     name: "Classic Margherita",
     description: "San Marzano-style sauce, fresh basil, and buffalo-soft cheese.",
     basePrice: 449,
-    image: "/menu/menu-margherita.jpg",
+    image: asset("/menu/menu-margherita.jpg"),
   },
 ] as const
 

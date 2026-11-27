@@ -2,6 +2,7 @@ import { useEffect } from "react"
 import { BrandLogo } from "@/components/BrandLogo"
 import { useExperience } from "@/context/ExperienceContext"
 import { Button } from "@/components/ui/button"
+import { asset } from "@/lib/asset"
 
 export function LoadingScreen() {
   const { entered, loading, progress, enterExperience } = useExperience()
@@ -24,7 +25,7 @@ export function LoadingScreen() {
       <div
         className="pointer-events-none absolute inset-0 opacity-40"
         style={{
-          backgroundImage: "url(/hero/poster.jpg)",
+          backgroundImage: `url(${asset("/hero/poster.jpg")})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           filter: "blur(12px) brightness(0.35)",

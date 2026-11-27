@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import type { PizzaSize } from "@/data/content"
+import { asset } from "@/lib/asset"
 
 /** Full diameter scale by size — clip always shows exact half. */
 const sizeScale: Record<PizzaSize, number> = {
@@ -75,7 +76,7 @@ export function MenuRollingPizza({ size = "M" }: { size?: PizzaSize }) {
               style={{ transform: `rotate(${rotation}deg)` }}
             >
               <img
-                src="/menu/rolling-pizza.png"
+                src={asset("/menu/rolling-pizza.png")}
                 alt=""
                 draggable={false}
                 className="menu-roll-img"

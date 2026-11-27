@@ -1,5 +1,6 @@
 import { BrandLogo } from "@/components/BrandLogo"
 import { brand, navLinks } from "@/data/content"
+import { asset } from "@/lib/asset"
 
 export function Footer() {
   return (
@@ -7,7 +8,7 @@ export function Footer() {
       {/* Charcoal + fire — fades up into the page (no hard line) */}
       <div className="absolute inset-0" aria-hidden>
         <img
-          src="/footer-charcoal.jpg"
+          src={asset("/footer-charcoal.jpg")}
           alt=""
           className="h-full w-full object-cover object-[center_75%] opacity-95"
         />

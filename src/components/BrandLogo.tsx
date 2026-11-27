@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset"
 import { cn } from "@/lib/utils"
 
 type BrandLogoProps = {
@@ -25,7 +26,7 @@ export function BrandLogo({
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <img
-        src="/logo.png"
+        src={asset("/logo.png")}
         alt=""
         aria-hidden
         className={cn(

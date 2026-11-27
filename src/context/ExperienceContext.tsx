@@ -8,19 +8,20 @@ import {
   useState,
   type ReactNode,
 } from "react"
+import { asset } from "@/lib/asset"
 
-const VIDEO_SRC = "/hero/hero.mp4"
-const AUDIO_SRC = "/hero/soundtrack.mp3"
-const POSTER_SRC = "/hero/poster.jpg"
+const VIDEO_SRC = asset("/hero/hero.mp4")
+const AUDIO_SRC = asset("/hero/soundtrack.mp3")
+const POSTER_SRC = asset("/hero/poster.jpg")
 
 const PRELOAD_URLS = [
   POSTER_SRC,
   AUDIO_SRC,
   VIDEO_SRC,
-  "/menu/menu-pepperoni.jpg",
-  "/menu/menu-garden.jpg",
-  "/menu/menu-bbq.jpg",
-  "/menu/menu-margherita.jpg",
+  asset("/menu/menu-pepperoni.jpg"),
+  asset("/menu/menu-garden.jpg"),
+  asset("/menu/menu-bbq.jpg"),
+  asset("/menu/menu-margherita.jpg"),
 ]
 
 type ExperienceContextValue = {

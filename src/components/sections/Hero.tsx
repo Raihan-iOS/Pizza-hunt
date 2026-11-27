@@ -3,10 +3,11 @@ import { BrandLogo } from "@/components/BrandLogo"
 import { Button } from "@/components/ui/button"
 import { useExperience } from "@/context/ExperienceContext"
 import { brand } from "@/data/content"
+import { asset } from "@/lib/asset"
 
-const VIDEO_SRC = "/hero/hero.mp4"
-const POSTER_SRC = "/hero/poster.jpg"
-const AUDIO_SRC = "/hero/soundtrack.mp3"
+const VIDEO_SRC = asset("/hero/hero.mp4")
+const POSTER_SRC = asset("/hero/poster.jpg")
+const AUDIO_SRC = asset("/hero/soundtrack.mp3")
 
 export function Hero() {
   const {
