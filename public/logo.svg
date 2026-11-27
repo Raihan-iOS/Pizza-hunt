@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="20" y1="108" x2="108" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E87A2E"/>
+      <stop offset="1" stop-color="#F0C14D"/>
+    </linearGradient>
+    <radialGradient id="sauce" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#E74C3C"/>
+      <stop offset="100%" stop-color="#7B241C"/>
+    </radialGradient>
+  </defs>
+  <!-- target rings only — no slash through pizza -->
+  <circle cx="64" cy="64" r="60" stroke="url(#gold)" stroke-width="2.5" opacity="0.85"/>
+  <circle cx="64" cy="64" r="52" stroke="#F0C14D" stroke-width="1" opacity="0.35"/>
+  <!-- pizza -->
+  <circle cx="64" cy="64" r="40" fill="#1A0F0A" stroke="url(#gold)" stroke-width="9"/>
+  <circle cx="64" cy="64" r="29" fill="url(#sauce)"/>
+  <circle cx="52" cy="54" r="4.2" fill="#F0C14D"/>
+  <circle cx="74" cy="50" r="3.4" fill="#F0C14D"/>
+  <circle cx="60" cy="72" r="3.8" fill="#F4C95F"/>
+  <circle cx="76" cy="68" r="2.8" fill="#F0C14D"/>
+</svg>
